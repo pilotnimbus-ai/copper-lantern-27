@@ -1,0 +1,15 @@
+COPYRIGHT AND TERMS
+
+Copyright (c) 2026-2027 the owner of this account. All rights reserved.
+This covers what the owner and their team created themselves. It does not cover parts made by others, see below.
+
+USE
+These files are an unfinished test version for invited testers. Invited testers may install and use them, free of charge, to test them. Without written permission from the owner you may not sell them, pass them on, upload them anywhere else, change them, or take their contents out to use them in something else. Where the law or the license of a single part allows you more, that stays. The owner can end the test at any time.
+
+NO WARRANTY
+The files come as they are, without any warranty. They can crash, lose data or stop working. As far as the law allows, neither the owner nor the companies and people whose parts are included are liable for damage that comes from using them.
+
+PARTS BY OTHERS
+Some parts were made by other people and belong to them. They are used under open licenses, which stay as they are; nothing here limits them. Every package holds a file Credits.txt that names these people, their licenses and what was changed, and a file Legal.txt with further notices.
+
+All names and trademarks belong to their owners. Nothing here is made, checked or supported by them.
